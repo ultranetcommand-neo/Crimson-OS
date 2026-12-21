@@ -1,26 +1,26 @@
 # Crimson OS
 
-**What happens between asking Q for help and getting the work back?**
+**Matt Gibson · Architect of Crimson OS. Independent researcher, inventor and systems engineer.**
 
-I’m Matt Gibson. I run Crimson Symphony Media, make music, write books and do independent research. When I sit down to record, I want to spend that hour playing guitar. I’m building Crimson OS so I can ask one question in the morning. **What needs me?**
+Crimson OS is a local-first operating system for coordinating AI agents. The operator controls the workspace, chooses the models and sets the limits of each assignment. Q coordinates the work and returns decisions that require human judgment.
 
-Q coordinates the work. The design gives me control of the files, the choice of models and the final say over what gets published. This repository opens up the shared workspace, the cockpit API and the rules for recording a result. You can try all three on your own machine.
+The example below follows a request from the cockpit API to a written decision in the shared workspace. A gate entry ID connects the decision to the build log so you can verify the handoff locally.
 
 [Matt’s project directory](https://github.com/ultranetcommand-neo) · [System design](MASTER_ARCHITECTURE.md) · [Research map](SILO_INDEX.md) · [Documentation](https://www.crimsonsymphonymedia.com/crimsonos/)
 
 ## Follow a task through the workspace
 
-Suppose I’m preparing for a recording session and ask, “Can I spend $20 on cables?” The public example uses a rule-based finance module. It needs no account data or model API key.
+An operator asks, “Can I spend $20 on cables?” The public example uses a rule-based finance module. It needs no account data or model API key.
 
 1. The [cockpit](Code/Node_1_Q_Frontend_Orchestrator/cockpit_server.py) accepts the question at `POST /finance/ask`.
 2. The [finance module](Code/engines/finance/engine.py) records the question in the build log and writes a brief to [Agent_Bridge](Agent_Bridge/). A gate entry ID connects the two.
-3. For this example the answer is **HOLD**. The module lacks account context. The brief explains why and leaves the spending decision with me.
+3. For this example the answer is **HOLD**. The module lacks account context. The brief explains why and leaves the spending decision with the operator.
 
 Another handoff is already in the repository. Read [Q’s assignment](Agent_Bridge/Node_1.md), then check [the return channel](Agent_Bridge/Node_1b.md). A simulated reply was retracted. You can see exactly why the assignment stayed open.
 
 ## Try it locally
 
-Use a disposable checkout. The example writes an audio-cable question to the bridge and log. Keep the services on a trusted local machine and use fictional inputs. The public cockpit has no authentication.
+Use a disposable checkout. The example writes a sample spending request to the bridge and log. Keep the services on a trusted local machine and use fictional inputs. The public cockpit has no authentication.
 
 ### Check the saved research first
 
