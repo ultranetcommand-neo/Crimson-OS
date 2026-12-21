@@ -1,5 +1,3 @@
-#### 2. `sympy_pullback_verification.py`
-```python
 """
 SymPy Verification of Canonical Tensor Injection J and Pullback L_local = J^T L_NS J
 """
