@@ -1,0 +1,12 @@
+test_all_layers (test_rmo_core.Test.test_all_layers) ... ok
+test_bad_json (test_rmo_core.Test.test_bad_json) ... ok
+test_demo (test_rmo_core.Test.test_demo) ... ok
+test_invalid_layers (test_rmo_core.Test.test_invalid_layers) ... ok
+test_local_note (test_rmo_core.Test.test_local_note) ... ok
+test_no_authority (test_rmo_core.Test.test_no_authority) ... ok
+test_wrap (test_rmo_core.Test.test_wrap) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK

@@ -1,0 +1,8 @@
+Reference,Quantity,Value,Footprint,Ordering guidance
+U1,1,MCP23017-E/SO,SOIC-28W 7.5x17.9mm,Microchip MCP23017-E/SO verify wide SOIC package
+D1-D12,12,red low-current LED,0805,select low-current red Vf 1.6-2.2 V; verify polarity and optical intensity
+R1-R12,12,1k 1%,0805,standard 0.1W or higher
+R13,1,10k 1%,0805,standard 0.1W or higher
+C1,1,100nF >=6.3V X7R,0805,decoupling
+C2,1,4.7uF >=6.3V X7R,0805,check DC bias
+J1,1,JST B4B-PH-K,PH 2mm THT vertical 4-pin,hand install; non-STEMMA pinout

@@ -1,0 +1,92 @@
+{
+  "body.stl": {
+    "triangles": 4228,
+    "edges_not_incident_to_two_triangles": 0,
+    "bounds_mm": [
+      [
+        -47.0,
+        47.0
+      ],
+      [
+        -47.0,
+        47.0
+      ],
+      [
+        0.0,
+        25.0
+      ]
+    ]
+  },
+  "carrier.stl": {
+    "triangles": 2220,
+    "edges_not_incident_to_two_triangles": 0,
+    "bounds_mm": [
+      [
+        -28.0,
+        28.0
+      ],
+      [
+        -28.0,
+        28.0
+      ],
+      [
+        0.0,
+        2.4
+      ]
+    ]
+  },
+  "cassette.stl": {
+    "triangles": 4128,
+    "edges_not_incident_to_two_triangles": 0,
+    "bounds_mm": [
+      [
+        -47.0,
+        47.0
+      ],
+      [
+        -47.0,
+        47.0
+      ],
+      [
+        0.0,
+        12.0
+      ]
+    ]
+  },
+  "face.stl": {
+    "triangles": 13420,
+    "edges_not_incident_to_two_triangles": 0,
+    "bounds_mm": [
+      [
+        -47.0,
+        47.0
+      ],
+      [
+        -47.0,
+        47.0
+      ],
+      [
+        -8.0,
+        3.0
+      ]
+    ]
+  },
+  "rear.stl": {
+    "triangles": 2572,
+    "edges_not_incident_to_two_triangles": 0,
+    "bounds_mm": [
+      [
+        -47.0,
+        47.0
+      ],
+      [
+        -47.0,
+        47.0
+      ],
+      [
+        0.0,
+        3.0
+      ]
+    ]
+  }
+}
